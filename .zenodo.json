@@ -1,0 +1,32 @@
+{
+  "title": "UPSC Civil Services interview marks by category, 2020-2025: statistical analysis of 5,352 recommended candidates",
+  "description": "<p>Statistical analysis of interview (personality test) marks awarded to 5,352 recommended candidates in the UPSC Civil Services Examination, 2020-2025, broken down by category (General, OBC, SC, ST, EWS).</p><p>The sole data source is the final mark-sheets that the Union Public Service Commission publishes for every recommended candidate; all six source PDFs are included so the chain from primary document to published figure can be verified end to end.</p><p>Tests reported include one-way ANOVA, Welch's t-test, Tukey HSD post-hoc comparisons, Kruskal-Wallis H, Mann-Whitney U, OLS regression of interview on written marks with 95% confidence intervals, category-by-year interaction terms with a joint F-test, and Cohen's d with bootstrap confidence intervals. Parametric and non-parametric results are reported side by side, and the analysis is stratified by written-mark quintile.</p><p><strong>Limitation:</strong> the data covers recommended candidates only; UPSC does not publish marks for candidates interviewed but not recommended. Conditioning on selection is conditioning on a collider. The measured category gap among recommended candidates is a direct observation, but any inference of a compensation effect is suggestive only and is downgraded accordingly. The analysis documents a pattern in the published marks, not a causal mechanism.</p>",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Skeptical Indian",
+      "affiliation": "Caste Free India"
+    }
+  ],
+  "keywords": [
+    "UPSC",
+    "Civil Services Examination",
+    "caste",
+    "reservation",
+    "affirmative action",
+    "India",
+    "public administration",
+    "interview bias",
+    "selection bias",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://castefreeindia.com/upsc-interview-marks-vs-caste-6-year-data-analysis-exposes-the-compensation-effect/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
