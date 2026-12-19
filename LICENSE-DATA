@@ -1,0 +1,38 @@
+# Licence for the data and analytical outputs
+
+The datasets and analytical outputs in this repository — everything in `outputs/`,
+including `raw_data.csv`, `cleaned_data.csv` and all derived statistical tables — are
+licensed under the
+
+    Creative Commons Attribution 4.0 International Licence (CC BY 4.0)
+
+Human-readable summary: https://creativecommons.org/licenses/by/4.0/
+Full legal code:        https://creativecommons.org/licenses/by/4.0/legalcode
+
+## What this allows
+
+You may share and adapt this material for any purpose, including commercially, which
+expressly includes news organisations, researchers and policy institutes.
+
+## What it requires
+
+Attribution. Credit the source, link to the licence, and indicate if you made changes.
+A sufficient credit line is:
+
+    UPSC Civil Services interview marks by category, 2020-2025.
+    Skeptical Indian / Caste Free India. CC BY 4.0.
+    https://github.com/lost-coder1/upsc-marks-analysis
+
+If you are citing specific figures in an article or paper, please cite the version DOI
+of the release you used, so your reference stays valid if the data is later corrected.
+
+## What is NOT covered by this licence
+
+The notebook and any other source code are licensed separately under the MIT Licence;
+see `LICENSE`.
+
+The UPSC mark-sheet PDFs (`upsc_marks_*.pdf`, `UPSC-Marks-2025_copy.pdf`) are
+publications of the Union Public Service Commission, Government of India. They are
+reproduced here unmodified so that the parsing and the analysis can be verified against
+the primary source. No copyright over those documents is claimed, and they are not
+relicensed by this file.
