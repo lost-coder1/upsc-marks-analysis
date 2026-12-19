@@ -106,5 +106,11 @@ error in the parsing or the statistics, it will be fixed and the correction note
 
 ## Licence
 
-See `LICENSE`. The source PDFs are Government of India publications and are reproduced
-here for verification.
+| What | Licence |
+|---|---|
+| Data and analytical outputs (`outputs/`) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — see `LICENSE-DATA` |
+| Notebook and any source code | MIT — see `LICENSE` |
+| UPSC mark-sheet PDFs | Government of India publications, reproduced unmodified for verification. No copyright claimed. |
+
+CC BY 4.0 permits commercial reuse, news organisations included. It asks only that you
+credit the source and say whether you changed anything.
