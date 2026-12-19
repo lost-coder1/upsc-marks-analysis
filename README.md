@@ -1,5 +1,8 @@
 # UPSC Civil Services interview marks by category, 2020–2025
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25420594.svg)](https://doi.org/10.5281/zenodo.25420594)
+[![Licence: CC BY 4.0](https://img.shields.io/badge/data%20licence-CC%20BY%204.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/)
+
 Statistical analysis of interview (personality test) marks awarded to **5,352 recommended
 candidates** in the UPSC Civil Services Examination across six years, broken down by
 category (General / OBC / SC / ST / EWS).
@@ -99,7 +102,12 @@ Run top to bottom. Everything in `outputs/` is regenerated.
 
 > Skeptical Indian (2026). *UPSC Civil Services interview marks by category, 2020–2025:
 > statistical analysis of 5,352 recommended candidates.* Caste Free India.
-> https://github.com/lost-coder1/upsc-marks-analysis
+> https://doi.org/10.5281/zenodo.25420594
+
+That is the **concept DOI**: it always resolves to the newest version, so the reference
+stays valid if the data is later corrected. To pin the exact release you used, cite the
+version DOI instead — v1.0.0 is
+[10.5281/zenodo.25420595](https://doi.org/10.5281/zenodo.25420595).
 
 Corrections and methodological criticism are welcome — open an issue. If you find an
 error in the parsing or the statistics, it will be fixed and the correction noted.
